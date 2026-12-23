@@ -100,6 +100,17 @@ Edit `src/app/page.tsx`:
 />
 ```
 
+### Update the Resume
+
+Edit `resume/resume.html`, then regenerate `public/assets/ben_doggett_resume.pdf`:
+
+```bash
+npm run resume:pdf
+```
+
+This needs Google Chrome (set `CHROME_PATH` if it isn't found), Node 22.18+, and
+macOS for the Helvetica Neue font. Pass `-- some/other.pdf` to write elsewhere.
+
 ### Add Projects
 
 Update the `sampleProjects` array in `src/app/page.tsx`:
