@@ -48,6 +48,17 @@ export const experienceEntries = [
 
 export const projects: Project[] = [
   {
+    id: "7",
+    title: "Up and Running",
+    description:
+      "Desktop app for the crew setting up a show. Run sheets keep the photo, diagram, and how-to on the step that needs them, and a live routing view traces any channel from the mic to the last speaker. Checklists export as a single web page that works offline, so volunteers install nothing. An MCP server lets Claude and Codex help fill in a project. Released as signed macOS and Windows builds.",
+    mediaUrl: "/assets/up-and-running.mp4",
+    mediaAlt: "Up and Running run sheet and signal routing demonstration",
+    mediaType: "video",
+    websiteUrl: "https://upandrunning.app",
+    techStack: "TypeScript, React, Vite, Tauri, Rust, CSS Modules, MCP",
+  },
+  {
     id: "6",
     title: "Lightz",
     description:
