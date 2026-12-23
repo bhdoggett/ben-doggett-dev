@@ -156,9 +156,11 @@
 .modalContent {
   position: relative;
   width: 100%;
-  max-width: 1200px;
-  height: 90vh;
-  background-color: var(--color-background);
+  /* Hug a letter-size page: 8px padding, plus the 40px toolbar */
+  max-width: calc(8.5in + 16px);
+  height: min(calc(11in + 48px), 94vh);
+  padding: 0 8px 8px;
+  background-color: var(--color-surface);
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
@@ -182,87 +184,43 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: var(--space-md);
-  background-color: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
+  padding: 4px 0;
   flex-shrink: 0;
 }
 
-.closeButton {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  min-width: 44px;
-  min-height: 44px;
-  padding: 0;
-  background-color: transparent;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  color: var(--color-text-primary);
-  transition:
-    background-color var(--transition-fast),
-    transform var(--transition-fast);
-}
-
-.closeButton:hover {
-  background-color: var(--color-border);
-  transform: scale(1.05);
-}
-
-.closeButton:focus-visible {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 2px;
-}
-
-.closeButton:active {
-  transform: scale(0.95);
-}
-
+.closeButton,
 .downloadButton {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
-  min-width: 44px;
-  min-height: 44px;
+  width: 32px;
+  height: 32px;
   padding: 0;
-  background-color: var(--color-accent);
-  color: #ffffff;
+  background-color: transparent;
   border: none;
-  border-radius: 8px;
+  border-radius: 6px;
   cursor: pointer;
-  box-shadow: var(--shadow-sm);
-  transition:
-    transform var(--transition-fast),
-    box-shadow var(--transition-fast),
-    background-color var(--transition-fast);
-  text-decoration: none;
+  color: var(--color-text-primary);
+  transition: background-color var(--transition-fast);
 }
 
+.closeButton:hover,
 .downloadButton:hover {
-  transform: scale(1.05);
-  box-shadow: var(--shadow-md);
-  filter: brightness(1.1);
+  background-color: var(--color-border);
+  color: var(--color-text-primary);
 }
 
+.closeButton:focus-visible,
 .downloadButton:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
 
-.downloadButton:active {
-  transform: scale(0.95);
-}
-
-.pdfFrame {
+.resumeFrame {
   width: 100%;
   height: 100%;
   border: none;
-  background-color: var(--color-surface);
+  background-color: #ffffff;
   flex: 1;
 }
 
@@ -319,27 +277,17 @@
   }
 
   .modalContent {
-    height: 100vh;
+    height: 100dvh;
     max-width: 100%;
+    padding: 0;
     border-radius: 0;
   }
 
-  .modalHeader {
-    padding: var(--space-sm);
-  }
-
+  /* Larger touch targets */
   .closeButton,
   .downloadButton {
-    width: 40px;
-    height: 40px;
-    min-width: 40px;
-    min-height: 40px;
-  }
-
-  .closeButton svg,
-  .downloadButton svg {
-    width: 20px;
-    height: 20px;
+    width: 44px;
+    height: 44px;
   }
 }
 
@@ -358,10 +306,6 @@
   .tech {
     font-size: 1.25rem;
   }
-
-  .modalContent {
-    max-width: 95%;
-  }
 }
 
 /* Reduced Motion Support */
@@ -377,15 +321,5 @@
   .closeButton,
   .downloadButton {
     transition: none;
-  }
-
-  .closeButton:hover,
-  .downloadButton:hover {
-    transform: none;
-  }
-
-  .closeButton:active,
-  .downloadButton:active {
-    transform: none;
   }
 }

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<!--
+  Source of truth for the resume, also shown in the site's resume modal. Edit this file, then run `npm run resume:pdf`
+  to regenerate public/assets/ben_doggett_resume.pdf.
+
+  The page is nearly full: adding a line can push Education onto a second page.
+  The export prints the page count; it should stay at 1.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base target="_blank" />
+    <title>Ben Doggett Resume</title>
+    <style>
+      :root {
+        --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        --color-heading: #000;
+        --color-strong: #263547;
+        --color-body: #434343;
+        --color-muted: #999;
+        --color-rule: #888;
+        --color-link: #15c;
+        --size-body: 9.5pt;
+        --line-body: 11.97pt;
+        --size-large: 10pt;
+        --line-large: 12.6pt;
+      }
+
+      @page {
+        size: letter;
+        margin: 21.75pt 27pt 21pt;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        padding-right: 11.5pt;
+        font: 300 var(--size-body) / var(--line-body) var(--font);
+        color: var(--color-body);
+        font-kerning: none;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      a {
+        color: var(--color-link);
+      }
+
+      strong {
+        font-weight: 700;
+      }
+
+      /* Header */
+      /* Centred on the page; body text stops 11.5pt short of the right margin. */
+      header {
+        margin-right: -11.5pt;
+        text-align: center;
+      }
+
+      h1 {
+        font-size: 16pt;
+        line-height: 20pt;
+        color: var(--color-heading);
+      }
+
+      .contact {
+        font-size: 11pt;
+        line-height: 14pt;
+        font-style: italic;
+        color: var(--color-strong);
+      }
+
+      /* Sections */
+      h2 {
+        margin: var(--heading-above, 5.7pt) 0.5pt var(--rule-below, 2.6pt) 0;
+        font-size: 13pt;
+        line-height: 16pt;
+        color: var(--color-heading);
+        break-after: avoid;
+      }
+
+      h2::after {
+        content: "";
+        display: block;
+        margin: var(--rule-above, 5.1pt) 0 0 3pt;
+        border-top: 0.75pt solid var(--color-rule);
+      }
+
+      /* Per-section spacing, matched to the original layout */
+      .profile {
+        --heading-above: 16.2pt;
+        --rule-above: 7.4pt;
+        --rule-below: 1.5pt;
+      }
+
+      .projects {
+        --rule-below: 8.4pt;
+      }
+
+      .education {
+        --heading-above: 4pt;
+        --rule-below: 3.6pt;
+      }
+
+      .summary {
+        font-size: 10.5pt;
+        line-height: 15.2pt;
+      }
+
+      .skills,
+      .education {
+        font-size: var(--size-large);
+        line-height: var(--line-large);
+        color: var(--color-strong);
+      }
+
+      .skills {
+        margin-top: 3.5pt;
+      }
+
+      /* Jobs, projects and degrees */
+      article {
+        break-inside: avoid;
+      }
+
+      article + article {
+        margin-top: 3.15pt;
+      }
+
+      h3 {
+        font-size: inherit;
+        font-weight: 300;
+        color: var(--color-strong);
+      }
+
+      .job h3,
+      .education li {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .job h3 strong {
+        color: var(--color-heading);
+      }
+
+      .where {
+        font-style: italic;
+        color: var(--color-muted);
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      article li {
+        position: relative;
+        padding-left: 9pt;
+      }
+
+      article li::before {
+        content: "●";
+        position: absolute;
+        left: 0;
+        font: 8pt / var(--line-body) Arial, sans-serif;
+        color: var(--color-heading);
+      }
+
+      /* Browser only: shown in the site's resume modal, or opened directly */
+      @media screen {
+        body {
+          max-width: 8.5in;
+          margin: 0 auto;
+          padding: 21.75pt 38.5pt 21pt 27pt;
+          background: #fff;
+        }
+      }
+
+      @media screen and (min-width: 900px) {
+        html {
+          background: #ddd;
+        }
+
+        body {
+          min-height: 11in;
+          margin: 24px auto;
+        }
+      }
+
+      @media screen and (max-width: 767px) {
+        body {
+          padding: 16px;
+        }
+
+        header {
+          margin-right: 0;
+        }
+
+        .job h3,
+        .education li {
+          flex-wrap: wrap;
+          column-gap: 8px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>BEN DOGGETT</h1>
+      <p class="contact">
+        bdoggett@gmail.com | Springfield, VA | (571) 218-2245 |
+        <a href="http://dev.bendoggett.com/">Portfolio</a> |
+        <a href="http://linkedin.com/in/bhdoggett">LinkedIn</a> |
+        <a href="http://github.com/bhdoggett">GitHub</a>
+      </p>
+    </header>
+
+    <section class="profile">
+      <h2>FULL STACK SOFTWARE DEVELOPER</h2>
+      <div class="summary">
+        <p>Full stack software developer with a background in leadership, problem-solving, and team collaboration.</p>
+        <p>Committed to building intuitive, efficient software solutions that solve real problems and enhance user experience.</p>
+      </div>
+      <div class="skills">
+        <p><strong>Languages:</strong> TypeScript, JavaScript, HTML, CSS, Dart</p>
+        <p><strong>Tools/Frameworks:</strong> React, Next.js, Node.js, Express, MongoDB, PostgreSQL, Tailwind, Git, Flutter, VS Code, Cursor, Jira, AWS S3, Socket.io, OCR.space</p>
+        <p><strong>Soft Skills:</strong> Team leadership, problem solving, analysis, adaptability, communication, creativity</p>
+      </div>
+    </section>
+
+    <section class="experience">
+      <h2>EXPERIENCE</h2>
+
+      <article class="job">
+        <h3><strong>Software Engineer (Contract)</strong> <span class="where">TheoTech (April 2026 - Present)</span></h3>
+        <ul>
+          <li>Built a ProPresenter integration delivering live multi-language slide translation to audience and projector screens, from a browser WebSocket connector through a server-side pipeline</li>
+          <li>Added OCR for graphical slides with a tenant-scoped LRU cache, and managed S3 thumbnail delivery through a CDN</li>
+          <li>Turned a subscriber request into whole-playlist translation, Planning Center plan import, and a single read-only link for translators</li>
+          <li>Built a song translation memory that reuses reviewed translations across differing slide line breaks, including right-to-left languages</li>
+          <li>Built PowerPoint and ProPresenter song import with duplicate detection and an optional AI cleanup step</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h3><strong>Intern</strong> <span class="where">Aypex (September - October 2025)</span></h3>
+        <ul>
+          <li>Learned and applied Flutter/Dart to support an AI-integrated athletics mobile application</li>
+          <li>Coordinated with development team to address critical bugs and improved overall UI/UX</li>
+          <li>Implemented frontend and backend for a new user-feedback feature</li>
+          <li>Utilized Jira to manage tasks, track progress, and maintain efficient project workflow</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h3><strong>Student - Full Stack Developer</strong> <span class="where">Parsity (October 2024 - June 2025)</span></h3>
+        <ul>
+          <li>Immersive full stack development program with industry mentor-led guidance</li>
+          <li>Increased proficiency in HTML, CSS, Bootstrap, Tailwind, JavaScript, React, Node.js, Express, MongoDB</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h3><strong>Music Director</strong> <span class="where">Various Churches – Washington, D.C. (2009 - Present)</span></h3>
+        <ul>
+          <li>Led volunteer teams of 40+ volunteers and professional musicians</li>
+          <li>Coordinated weekly services and special events using industry-standard tools and software</li>
+          <li>Built and nurtured creative communities of musicians, fostering both individual growth and collaborative excellence</li>
+          <li>Managed group dynamics &amp; disagreements while maintaining a cohesive and goal-oriented team culture</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="projects">
+      <h2>TECHNICAL PROJECTS</h2>
+
+      <article class="project">
+        <h3><strong>Citizen Sampler</strong> - Full stack musical app for recording sample-based beats | <a href="http://www.citizensampler.com/">Website</a> | <a href="http://www.github.com/bhdoggett/citizen-sampler.git">Github</a></h3>
+        <ul>
+          <li>Available on the web, as a desktop app, and as an audio plugin</li>
+          <li>Built using React, Next.js, TypeScript, Node.js, Express, and Tone.js for interactive audio playback</li>
+          <li>Designed responsive front end with Tailwind and managed sample playback and recording logic</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <h3><strong>Lightz</strong> - Desktop app for controlling DMX stage lighting hardware, built for live production use | <a href="https://lightz.benapps.xyz/">Website</a> | <a href="https://github.com/bhdoggett/lightz">Github</a></h3>
+        <ul>
+          <li>Built a cross-architecture macOS desktop app with Electron, React, and TypeScript, driving dual-universe DMX output</li>
+          <li>Implemented scene recall with fade transitions, DCA-style fixture groups with integration for external show-control triggering</li>
+          <li>Packaged, versioned, and released the app with .dmg installers for Apple Silicon and Intel via versioned GitHub Releases</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <h3><strong>Kraftwerd</strong> - Turn-based multiplayer word game | <a href="https://kraftwerd.benapps.xyz/">Website</a></h3>
+        <ul>
+          <li>Built for web, iOS, and Android from a single React codebase using TypeScript, Vite, Capacitor, and a Convex backend</li>
+          <li>Implemented turn-based multiplayer with friend invites, plus a computer opponent so guests can play without an account</li>
+          <li>Collaborated with a small product team on UI design, iterating on layouts and gameplay flow from playtest feedback</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <h3><strong>Underscore Apps</strong> - Collection of single-purpose browser tools with a minimalist design philosophy | <a href="https://underscoreapps.com/">Website</a> | <a href="https://github.com/bhdoggett/underscoreapps">Github</a></h3>
+        <ul>
+          <li>Built with React 18, TypeScript, and Vite; custom CSS design system with dark/light theming</li>
+          <li>Leveraged native browser APIs including Web Audio (tuner, metronome) and Canvas (drawing tool with IndexedDB persistence)</li>
+          <li>Designed for open source contribution with an agent-optimized Claude Code slash command for contributors</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="education">
+      <h2>EDUCATION</h2>
+      <ul>
+        <li>Certificate in Full Stack Development <span class="where">Parsity</span></li>
+        <li>Master of Arts in Religion <span class="where">Reformed Theological Seminary, DC</span></li>
+        <li>Bachelor of Arts in Economics and Religion, Summa Cum Laude <span class="where">University of Mary Washington</span></li>
+      </ul>
+    </section>
+  </body>
+</html>

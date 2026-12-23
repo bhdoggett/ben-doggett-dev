@@ -41,7 +41,7 @@ A modern, accessible, and responsive portfolio website built with Next.js 16, Ty
 ### Prerequisites
 
 - Node.js 18+
-- npm, yarn, pnpm, or bun
+- npm
 
 ### Installation
 
@@ -99,6 +99,17 @@ Edit `src/app/page.tsx`:
   resumeUrl="/assets/your_resume.pdf"
 />
 ```
+
+### Update the Resume
+
+Edit `public/resume.html` (shown in the resume modal), then regenerate `public/assets/ben_doggett_resume.pdf`:
+
+```bash
+npm run resume:pdf
+```
+
+This needs Google Chrome (set `CHROME_PATH` if it isn't found), Node 22.18+, and
+macOS for the Helvetica Neue font. Pass `-- some/other.pdf` to write elsewhere.
 
 ### Add Projects
 
