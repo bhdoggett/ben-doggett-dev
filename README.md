@@ -41,7 +41,7 @@ A modern, accessible, and responsive portfolio website built with Next.js 16, Ty
 ### Prerequisites
 
 - Node.js 18+
-- npm, yarn, pnpm, or bun
+- npm
 
 ### Installation
 
