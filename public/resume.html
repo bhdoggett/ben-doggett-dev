@@ -239,7 +239,7 @@
         <h3><strong>Software Engineer (Contract)</strong> <span class="where">TheoTech (April 2026 - Present)</span></h3>
         <ul>
           <li>Built a ProPresenter integration delivering live multi-language slide translation to audience and projector screens, from a browser WebSocket connector through a server-side pipeline</li>
-          <li>Added OCR for graphical slides with a tenant-scoped LRU cache, and managed S3 thumbnail delivery through a CDN</li>
+          <li>Added OCR for graphical slides with a tenant-scoped cache, and managed S3 thumbnail delivery through a CDN</li>
           <li>Turned a subscriber request into whole-playlist translation, Planning Center plan import, and a single read-only link for translators</li>
           <li>Built a song translation memory that reuses reviewed translations across differing slide line breaks, including right-to-left languages</li>
           <li>Built PowerPoint and ProPresenter song import with duplicate detection and an optional AI cleanup step</li>
@@ -281,9 +281,9 @@
       <article class="project">
         <h3><strong>Citizen Sampler</strong> - Full stack musical app for recording sample-based beats | <a href="http://www.citizensampler.com/">Website</a> | <a href="http://www.github.com/bhdoggett/citizen-sampler.git">Github</a></h3>
         <ul>
-          <li>Available on the web, as a desktop app, and as an audio plugin</li>
-          <li>Built using React, Next.js, TypeScript, Node.js, Express, and Tone.js for interactive audio playback</li>
-          <li>Designed responsive front end with Tailwind and managed sample playback and recording logic</li>
+          <li>Built the web app with React, Next.js, TypeScript, Node.js, and MongoDB, with a custom sampler on top of Tone.js</li>
+          <li>Wrote its recording, quantizing, and multi-track loop scheduling logic, with WAV export for each track</li>
+          <li>Used AI coding tools to extend it to a desktop app and an audio plugin that share the web app's React interface</li>
         </ul>
       </article>
 
@@ -308,9 +308,9 @@
       <article class="project">
         <h3><strong>Up and Running</strong> - Desktop app for running event setup, from checklists to signal routing | <a href="https://upandrunning.app/">Website</a></h3>
         <ul>
-          <li>Built a macOS and Windows app with Tauri, React, TypeScript, and Rust, with signed installers and automatic updates</li>
+          <li>Built a macOS and Windows app with Tauri, React, and TypeScript, with signed installers and automatic updates</li>
           <li>Modeled audio gear and cabling as a live signal graph that traces any channel from microphone to speaker</li>
-          <li>Built an MCP server that lets Claude and Codex fill in projects, with every batch of changes logged and reversible</li>
+          <li>Used AI coding tools to add an MCP server, so Claude and Codex can fill in projects from a user's notes and photos</li>
         </ul>
       </article>
     </section>

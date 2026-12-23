@@ -41,7 +41,7 @@ export const experienceEntries = [
       "Built Planning Center plan import with a full review screen, from the same subscriber's request",
       "Built a song translation memory that reuses reviewed translations across differing slide line breaks, including right-to-left languages",
       "Built PowerPoint and ProPresenter song import with duplicate detection and an optional AI cleanup step",
-      "Added OCR for graphical slides with a tenant-scoped LRU cache, and managed S3 thumbnail delivery through a CDN",
+      "Added OCR for graphical slides with a tenant-scoped cache, and managed S3 thumbnail delivery through a CDN",
     ],
   },
 ];
@@ -56,7 +56,7 @@ export const projects: Project[] = [
     mediaAlt: "Up and Running run sheet and signal routing demonstration",
     mediaType: "video",
     websiteUrl: "https://upandrunning.app",
-    techStack: "TypeScript, React, Vite, Tauri, Rust, CSS Modules, MCP",
+    techStack: "TypeScript, React, Vite, Tauri, CSS Modules, MCP",
   },
   {
     id: "6",
@@ -93,7 +93,7 @@ export const projects: Project[] = [
     websiteUrl: "https://citizensampler.com",
     githubUrl: "https://github.com/bhdoggett/citizen-sampler",
     techStack:
-      "Typescript, React, Next.js, CSS Modules, Express, Node.js, MongoDB, Tone.js",
+      "TypeScript, React, Next.js, CSS Modules, Hono, Node.js, MongoDB, Tone.js",
   },
   {
     id: "4",
