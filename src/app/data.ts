@@ -62,9 +62,9 @@ export const projects: Project[] = [
     id: "6",
     title: "Lightz",
     description:
-      "macOS desktop app for controlling DMX stage lighting through an Enttec USB interface, built for live production use. Recalls scenes with fade transitions, scales fixture groups in real time with DCA-style faders, and takes show-control triggers from Bitfocus Companion. Released as .dmg installers for Apple Silicon and Intel through versioned GitHub Releases.",
+      "macOS desktop app for controlling DMX stage lighting through an Enttec USB interface, built for live production use. Recalls scenes with fade transitions, scales fixture groups in real time with DCA-style faders, and takes show-control triggers from Bitfocus Companion. A stage visualizer shows each light's color and level, and clicking a light adjusts it. Signed and notarized installers for Apple Silicon and Intel update themselves from versioned GitHub Releases.",
     mediaUrl: "/assets/lightz.mp4",
-    mediaAlt: "Lightz web demo recalling lighting scenes",
+    mediaAlt: "Lightz web demo adjusting lights from the stage visualizer",
     mediaType: "video",
     websiteUrl: "https://lightz.benapps.xyz",
     githubUrl: "https://github.com/bhdoggett/lightz",
