@@ -11,7 +11,8 @@ export const headerData = {
     "Next.js | Express | MongoDB",
     "PostgreSQL | Tailwind | REST APIs",
   ],
-  resumeUrl: "/assets/ben_doggett_resume.pdf",
+  resumeUrl: "/resume.html",
+  resumePdfUrl: "/assets/ben_doggett_resume.pdf",
 };
 
 export const experienceEntries = [

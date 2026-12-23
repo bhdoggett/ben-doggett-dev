@@ -1,4 +1,4 @@
-// Prints resume/resume.html to PDF with headless Chrome.
+// Prints public/resume.html to PDF with headless Chrome.
 // Usage: npm run resume:pdf [-- output.pdf]
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -7,7 +7,7 @@ import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
 const root = resolve(import.meta.dirname, "..");
-const source = join(root, "resume/resume.html");
+const source = join(root, "public/resume.html");
 const output = resolve(
   process.argv[2] ?? join(root, "public/assets/ben_doggett_resume.pdf"),
 );

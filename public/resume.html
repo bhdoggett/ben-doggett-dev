@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--
-  Source of truth for the resume. Edit this file, then run `npm run resume:pdf`
+  Source of truth for the resume, also shown in the site's resume modal. Edit this file, then run `npm run resume:pdf`
   to regenerate public/assets/ben_doggett_resume.pdf.
 
   The page is nearly full: adding a line can push Education onto a second page.
@@ -10,6 +10,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base target="_blank" />
     <title>Ben Doggett Resume</title>
     <style>
       :root {
@@ -169,18 +170,40 @@
         color: var(--color-heading);
       }
 
-      /* Browser preview only */
+      /* Browser only: shown in the site's resume modal, or opened directly */
       @media screen {
+        body {
+          max-width: 8.5in;
+          margin: 0 auto;
+          padding: 21.75pt 38.5pt 21pt 27pt;
+          background: #fff;
+        }
+      }
+
+      @media screen and (min-width: 900px) {
         html {
           background: #ddd;
         }
 
         body {
-          width: 8.5in;
           min-height: 11in;
           margin: 24px auto;
-          padding: 21.75pt 38.5pt 21pt 27pt;
-          background: #fff;
+        }
+      }
+
+      @media screen and (max-width: 767px) {
+        body {
+          padding: 16px;
+        }
+
+        header {
+          margin-right: 0;
+        }
+
+        .job h3,
+        .education li {
+          flex-wrap: wrap;
+          column-gap: 8px;
         }
       }
     </style>

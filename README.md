@@ -102,7 +102,7 @@ Edit `src/app/page.tsx`:
 
 ### Update the Resume
 
-Edit `resume/resume.html`, then regenerate `public/assets/ben_doggett_resume.pdf`:
+Edit `public/resume.html` (shown in the resume modal), then regenerate `public/assets/ben_doggett_resume.pdf`:
 
 ```bash
 npm run resume:pdf

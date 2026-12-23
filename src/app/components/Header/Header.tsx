@@ -11,9 +11,16 @@ interface HeaderProps {
   title: string;
   tech: string[];
   resumeUrl: string;
+  resumePdfUrl: string;
 }
 
-export function Header({ name, title, tech, resumeUrl }: HeaderProps) {
+export function Header({
+  name,
+  title,
+  tech,
+  resumeUrl,
+  resumePdfUrl,
+}: HeaderProps) {
   const [showResume, setShowResume] = useState(false);
   const [currentTechIndex, setCurrentTechIndex] = useState(0);
 
@@ -115,8 +122,8 @@ export function Header({ name, title, tech, resumeUrl }: HeaderProps) {
                 aria-label="Close resume viewer"
               >
                 <svg
-                  width="24"
-                  height="24"
+                  width="18"
+                  height="18"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -130,14 +137,14 @@ export function Header({ name, title, tech, resumeUrl }: HeaderProps) {
                 </svg>
               </button>
               <a
-                href={resumeUrl}
+                href={resumePdfUrl}
                 download
                 className={styles.downloadButton}
                 aria-label="Download resume as PDF"
               >
                 <svg
-                  width="24"
-                  height="24"
+                  width="18"
+                  height="18"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -153,9 +160,9 @@ export function Header({ name, title, tech, resumeUrl }: HeaderProps) {
               </a>
             </div>
             <iframe
-              src={`${resumeUrl}#toolbar=0&navpanes=0`}
-              className={styles.pdfFrame}
-              title="Resume PDF"
+              src={resumeUrl}
+              className={styles.resumeFrame}
+              title="Resume"
             />
           </div>
         </div>
